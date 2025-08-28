@@ -1,0 +1,1 @@
+# Sim → MQTT → Backend → Firestore

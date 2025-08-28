@@ -1,0 +1,1 @@
+// Explains Firestore collections & documents
